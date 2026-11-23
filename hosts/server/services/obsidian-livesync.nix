@@ -32,8 +32,8 @@
     image = "couchdb:latest";
     environmentFiles = ["/etc/obsidian-livesync.env"];
     volumes = [
-      "/mnt/user/appdata/couchdb-obsidian-livesync/data:/opt/couchdb/data:rw"
-      "/mnt/user/appdata/couchdb-obsidian-livesync/etc:/opt/couchdb/etc/local.d:rw"
+      "/data/obsidian-livesync/data:/opt/couchdb/data:rw"
+      "/data/obsidian-livesync/etc:/opt/couchdb/etc/local.d:rw"
     ];
     ports = [
       "5984:5984/tcp"
