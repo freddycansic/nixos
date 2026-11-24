@@ -171,11 +171,16 @@ in {
         };
       };
 
-      home.packages = [pkgs.hyprlock.debug pkgs.gdb];
-      # ON NEXT CRASH:
-      # coredumpctl debug hyprlock
-      # Inside gdb: thread apply all bt full
-      programs.hyprlock.enable = true;
+      programs.hyprlock = {
+        enable = true;
+        settings = {
+          background = [
+            {
+              path = "${./wallpaper/brocolli.jpg}";
+            }
+          ];
+        };
+      };
 
       services.hypridle = {
         enable = true;
