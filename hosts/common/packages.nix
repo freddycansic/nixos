@@ -57,6 +57,7 @@
     pkgs.python3
     pkgs.wget
     pkgs.file # shows type of file
+    pkgs.imagemagick # convert image types
   ];
 
   fonts.packages = [
