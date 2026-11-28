@@ -55,6 +55,8 @@
     pkgs.exfatprogs # create exFAT partitions
     pkgs.poppler-utils # provies pdftotext cli tool
     pkgs.python3
+    pkgs.wget
+    pkgs.file # shows type of file
   ];
 
   fonts.packages = [
