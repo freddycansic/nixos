@@ -58,6 +58,7 @@
     pkgs.wget
     pkgs.file # shows type of file
     pkgs.imagemagick # convert image types
+    pkgs.nethogs
   ];
 
   fonts.packages = [
