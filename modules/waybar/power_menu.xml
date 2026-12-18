@@ -18,8 +18,8 @@
     </child>
 
     <child>
-      <object class="GtkMenuItem" id="suspend">
-        <property name="label">Suspend</property>
+      <object class="GtkMenuItem" id="sleep">
+        <property name="label">Sleep</property>
       </object>
     </child>
 
