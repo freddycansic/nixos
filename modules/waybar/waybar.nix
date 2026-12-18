@@ -85,7 +85,8 @@
             format = "";
             "format-ethernet" = "󰈀";
             "format-wifi" = "{icon}";
-            "format-disconnected" = "󰤮";
+            "format-disconnected" = "󰤫";
+            "format-disabled" = "󰪎";
             "format-icons" = ["󰤟" "󰤢" "󰤥" "󰤨"];
             "tooltip-format-wifi" = "{essid} ({signalStrength}%)";
             "tooltip-format-ethernet" = "{ifname}";

@@ -58,6 +58,8 @@
     pkgs.file # shows type of file
     pkgs.imagemagick # convert image types
     pkgs.nethogs
+    pkgs.proton-vpn
+    inputs.freesm.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 
   fonts.packages = [
